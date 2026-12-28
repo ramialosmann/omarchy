@@ -6,6 +6,8 @@ Everything I've made for [Omarchy](https://omarchy.org), in one place. Each piec
 
 ### [Omarchy dots](https://github.com/ramialosmann/omarchy-dots)
 
+[![My Omarchy desktop with the dock, the bar and the widgets](https://raw.githubusercontent.com/ramialosmann/omarchy-dots/main/preview.jpg)](https://github.com/ramialosmann/omarchy-dots)
+
 My whole desktop in one install script. It asks about each piece, and you take only what you like.
 
 ```sh
