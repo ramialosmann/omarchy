@@ -2,6 +2,16 @@
 
 Everything I've made for [Omarchy](https://omarchy.org), in one place. Each piece has its own repo and works on its own.
 
+## Everything at once
+
+### [Omarchy dots](https://github.com/ramialosmann/omarchy-dots)
+
+My whole desktop in one install script. It asks about each piece, and you take only what you like.
+
+```sh
+git clone https://github.com/ramialosmann/omarchy-dots && cd omarchy-dots && ./install.sh
+```
+
 ## Themes
 
 ### [Doom](https://github.com/ramialosmann/omarchy-doom-theme)
